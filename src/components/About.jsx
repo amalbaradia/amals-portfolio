@@ -5,13 +5,13 @@ function About() {
 
             <div className="card">
                 <p>
-                    I am a Computer Programming student with a strong interest in building practical, user-focused
-                    applications that combine clean design with solid functionality. Throughout my program, I have
-                    worked on a variety of projects ranging from full-stack web applications to mobile development and
-                    database systems. These experiences have allowed me to develop a well-rounded understanding of how
-                    software is designed, built, and maintained across different environments. I enjoy turning ideas
-                    into working solutions, especially when they involve solving real-world problems or improving user
-                    experiences through thoughtful design and implementation.
+                    I am a Computer Programming student who enjoys building practical and user-friendly applications.
+                    Throughout my program, I’ve worked on a variety of projects including full-stack web apps,
+                    mobile apps, and database systems. These experiences have helped me understand how different parts
+                    of an application work together, from the front end to the back end.
+                    I enjoy turning ideas into working solutions, especially when they solve real-world problems
+                    or improve the user experience. I’m always looking to learn new technologies and
+                    improve my skills as a developer.
                 </p>
             </div>
         </section>
